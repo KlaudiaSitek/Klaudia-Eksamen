@@ -19,3 +19,4 @@ farvePrikker.forEach(prik => {
     document.querySelector(`.farve-hotspot-${valgtFarve}`).classList.add('aktiv');
   });
 });
+

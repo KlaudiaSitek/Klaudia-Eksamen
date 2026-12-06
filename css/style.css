@@ -194,11 +194,15 @@ z-index:1;
 }
 
 /*Båndet der glider, nederste linje gør at den kører den evige glide-effekt*/
-.karousel-track{
+.karousel {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.karousel-track {
     display: flex;
-    gap:10px;
+    gap: 10px;
     width: max-content;
-    animation:glide 100s linear infinite;
 }
 
 /*pauser animationen når musen holdes hen over*/
