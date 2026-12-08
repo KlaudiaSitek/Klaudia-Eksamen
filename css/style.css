@@ -1078,69 +1078,55 @@ width:100%;
     margin-right:80px;
 }
 
-footer{
-    background-color: #f3dede;
-    display: flex;
-    gap: 80px;
-    padding: 60px 80px;
+/* Footer */
+
+footer {
+    position: relative;
+    width: 100%;
 }
 
-.footer-logo-section{
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 20px;
-}
+/* Baggrund og Lumina-logo */
 
-.cd-disk{
-    width: 60px;
-    height: 60px;
-    border-radius: 50%;
-    margin-left:-90px;
-}
-
-.logo-audio{
-    width: 30px;
+.footer-logo {
+    width: 100%;
     height: auto;
-    transform: rotate(0deg);
-    margin-left:-100px;
+    display: block;
 }
 
-.footer-kolonner{
+/* Placering af links oven på baggrunden */
+
+.footer-kolonner {
+    position: absolute;
+    top: 54%;
+    left: 9%;
+    right: 10%;
     display: flex;
-    gap: 100px;
-    flex: 1;
+    justify-content: space-between;
 }
 
-.footer-kolonne{
+/* Links */
+
+.footer-links {
     display: flex;
-    flex-direction: column;
-}
-
-.footer-overskrift{
-    font-family: 'Montserrat', sans-serif;
-    font-size: 1.1rem;
-    font-weight: 700;
-    margin-top: 30px;
-    margin-bottom: 20px;
-}
-
-.footer-overskrift:first-child{
-    margin-top: 0;
-}
-
-.footer-links{
+    gap: 20px;
     list-style: none;
     padding: 0;
     margin: 0;
-    display: flex;
-    flex-direction: column;
-    gap: 18px;
 }
 
-.footer-links a{
+.footer-links a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
     text-decoration: none;
-    color: var(--text-color);
-    font-family: 'Cormorant Garamond', Georgia, Serif;
-    font-size: 1.1rem;
+    color: #000000;
+    font-family: 'Inter', sans-serif;
+    font-size: 18px;
+}
+
+/* Ikoner */
+
+.footer-links img {
+    width: 24px;
+    height: 24px;
 }
