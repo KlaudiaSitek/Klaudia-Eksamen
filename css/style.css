@@ -13,7 +13,7 @@ scroll-behavior: smooth;
 
 /* Farvepalette - Nordic Ice Collection */
 :root {
-    --background: #fefbff;
+    --background: #ffffff;
     --border-color: #C3B6C9;
     --headline-color: #3B2D41;
     --text-color: #3B2D41;
@@ -196,7 +196,86 @@ z-index:1;
     from { transform: translateX(0);}
     to { transform: translateX(-50%);}
 }
+/* "Designet til hverdagen" sektionen (frame 3) */
 
+.designet-til-hverdagen {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: white;
+    padding: 80px 70px;
+    gap: 60px;
+}
+
+/* Tekst i venstre side */
+.hverdagen-tekst {
+    width: 45%;
+    color: #1e1e1e;
+}
+
+.hverdagen-tekst h2 {
+    font-family: 'Doto', sans-serif;
+    font-size: 36px;
+    letter-spacing: 5px;
+    margin: 35px 0;
+}
+
+.hverdagen-tekst p {
+    font-size: 18px;
+    line-height: 1.5;
+}
+
+/* Produktspecifikationer */
+.produkt-specs {
+    display: flex;
+    justify-content: space-between;
+    list-style: none;
+    padding: 0;
+    margin: 100px 0;
+    text-align: center;
+}
+
+.produkt-specs img {
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+}
+
+/* Læg i kurv-knap */
+.kurv-knap {
+    background: linear-gradient(
+        90deg,
+        #EBE3EE,
+        #CBC7CC,
+        #C1B5B9,
+        #EBE3EE,
+        #C3B6C9
+    );
+    width: 85%;
+    padding: 25px;
+    border: none;
+    border-radius: 50px;
+    letter-spacing: 3px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+/* Produktbilleder i højre side */
+.hverdagen-billeder {
+    width: 55%;
+    display: flex;
+    flex-direction: column;
+}
+
+.hoejttaler-stor {
+    width: 65%;
+    align-self: flex-end;
+}
+
+.hoejttaler-lille {
+    width: 45%;
+    align-self: flex-start;
+}
 /*rammen omkring more than sound sektionen*/
 .stor-boks{
     box-sizing:border-box;
@@ -209,7 +288,7 @@ z-index:1;
     position: relative;
 }
 
-/*Vores tekst*/
+/*tekst*/
 .tekst{
     flex: 1 1 400px;
     max-width: 500px;
@@ -220,7 +299,7 @@ z-index:1;
     padding-top:300px;
 }
 
-/*vores hovedskrift*/
+/*hovedskrift*/
 .tekst h2{
      display: flex;
     margin-left:80px;
