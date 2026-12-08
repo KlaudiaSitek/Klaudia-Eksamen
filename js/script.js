@@ -1,9 +1,4 @@
-// Justerer hastigheden på hero-videoen
-const heroVideo = document.getElementById("hero-video");
 
-if (heroVideo) {
-    heroVideo.playbackRate = 0.60;
-}
 
 const farvePrikker = document.querySelectorAll('.farve-prik');
 const farveHotspots = document.querySelectorAll('.farve-hotspot');

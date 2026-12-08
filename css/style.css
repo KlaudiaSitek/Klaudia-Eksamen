@@ -976,20 +976,21 @@ width:100%;
     padding: 80px 20px;
 }
 
-.inkluderet-indhold{
+.inkluderet-indhold {
     display: flex;
     align-items: center;
+    max-width: 1320px;
+    margin: 0 auto;
     gap: 60px;
-    text-align: left;
 }
 
-.inkluderet-tekst{
-    background-color: #8a9a7b;
-    color: white;
-    padding: 25px;
-    border-radius: 12px;
-    max-width: 250px;
+.inkluderet-billede {
+    width: 60%;
+    height: auto;
 }
+
+
+
 
 .inkluderet-intro{
     font-family: 'Montserrat', sans-serif;
@@ -1043,11 +1044,7 @@ width:100%;
         linear-gradient(to bottom, var(--background) 0%, rgba(0,0,0,0) 10%, rgba(0,0,0,0) 90%, var(--background) 100%);
 }
 
-.inkluderet-billede{
-    width: 100%;
-    height: auto;
-    display: block;
-}
+
 
 .laeg-i-kurv-lumina{
     background-color: #f9f1ea;
