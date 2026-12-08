@@ -201,30 +201,54 @@ z-index:1;
 .designet-til-hverdagen {
     display: flex;
     align-items: center;
-    justify-content: space-between;
     background-color: white;
-    padding: 80px 70px;
-    gap: 60px;
+    padding: 60px 80px;
+    min-height: 1020px;
+    gap: 40px;
 }
 
-/* Tekst i venstre side */
 .hverdagen-tekst {
-    width: 45%;
+    width: 40%;
+    max-width: 530px;
     color: #1e1e1e;
 }
 
 .hverdagen-tekst h2 {
     font-family: 'Doto', sans-serif;
     font-size: 36px;
+    font-weight: 500;
     letter-spacing: 5px;
-    margin: 35px 0;
+    margin: 40px 0;
 }
 
 .hverdagen-tekst p {
-    font-size: 18px;
+    font-family: 'Inter', sans-serif;
+    font-size: 20px;
     line-height: 1.5;
 }
 
+.hverdagen-label {
+    font-weight: 300;
+}
+.produkt-specs {
+    display: flex;
+    justify-content: space-between;
+    list-style: none;
+    padding: 0;
+    max-width: 530px;
+    margin: 110px 0 90px;
+    text-align: center;
+}
+
+.produkt-specs img {
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+}
+
+.produkt-specs p {
+    font-size: 18px;
+}
 /* Produktspecifikationer */
 .produkt-specs {
     display: flex;
@@ -262,7 +286,7 @@ z-index:1;
 
 /* Produktbilleder i højre side */
 .hverdagen-billeder {
-    width: 55%;
+    width: 500%;
     display: flex;
     flex-direction: column;
 }
@@ -364,30 +388,8 @@ z-index:1;
     font-size:1.3rem;
 }
 
-/*vores billede med højtaleren og disken*/
-.side-billede{
-    flex:1 1 400px;
-    width: 550px;
-    height:auto;
-    max-height: 900px;
-    object-fit: cover;
-    border-radius: 20px;
-    top: 200px;
-    right: 0px;
-    opacity: 85%;
-    position: absolute;
-}
 
-/*More than sound*/
-.hovedskrift{
-    display:flex;
-    margin-left: 80px;
-    margin-top: 200px;
-    margin-bottom: 600px;
-    position: relative;
-    min-height: 200px;
-    
-}
+
 
 /*titel*/
 .regn-stopper-ikke-titel{
