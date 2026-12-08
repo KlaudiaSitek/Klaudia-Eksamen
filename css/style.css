@@ -124,10 +124,10 @@ z-index:1;
 
 /*ydre ramme om karrusellen*/
 .karousel{
-    width: 100%;
-    overflow: hidden;
+ width: 100%;
+    overflow-x: auto;
+    padding: 0 60px;
 }
-
 /*hvert enkelt produktboks*/
 .lille-boks{
     text-decoration: none;
@@ -142,15 +142,15 @@ z-index:1;
     #CBC7CC 80%,
     #C3B6C9 100%
 );
-    width:350px;
-    border:none;
+    width:412px;
+    height: 553px;
+    border-radius: 35px;
     display:flex;
     justify-content:center;
     box-sizing:border-box;
     flex-direction: column;
-    gap: 1.5rem;
+    gap: 15px;
     text-align: left;
-    border-radius: 35px;
 }
 
 /*selve overskriften*/
