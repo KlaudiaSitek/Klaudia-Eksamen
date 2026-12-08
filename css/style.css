@@ -300,17 +300,71 @@ z-index:1;
     width: 45%;
     align-self: flex-start;
 }
-/*rammen omkring more than sound sektionen*/
-.stor-boks{
-    box-sizing:border-box;
-    display: flex;
-    gap: 70px;
-    width:100%;
-    align-items:center;
-    background-color:var(--background);
-    border:none;
-    position: relative;
+
+/* IPX5 sektionen (frame 4) */
+.ipx5-sektion {
+    width: 100%;
+    max-width: 1500px;
+    margin: 0 auto;
+    padding: 0 80px 100px;
+    background-color: #F5F5F5;
 }
+
+.ipx5-billede-boks {
+    position: relative;
+    width: 100%;
+}
+
+.ipx5-billede {
+    width: 100%;
+    display: block;
+    height: auto;
+}
+
+.ipx5-overlay-tekst {
+    position: absolute;
+    top: 180px;
+    left: 90px;
+}
+
+.ipx5-overlay-tekst h2 {
+    font-family: 'Inter', sans-serif;
+    font-size: 60px;
+    font-weight: 600;
+    line-height: 1.1;
+    color: #1e1e1e;
+    margin: 0;
+}
+
+.ipx5-info {
+    display: flex;
+    gap: 80px;
+    align-items: flex-start;
+    padding: 40px 80px 0;
+    background-color: #F5F5F5;
+}
+
+.ipx5-info h3 {
+    font-family: 'Inter', sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    color: #1e1e1e;
+    margin: 0;
+    min-width: 220px;
+}
+
+.ipx5-info p {
+    font-family: 'Inter', sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #1e1e1e;
+    margin: 0;
+    max-width: 500px;
+}
+
+
+
+
 
 /*tekst*/
 .tekst{
